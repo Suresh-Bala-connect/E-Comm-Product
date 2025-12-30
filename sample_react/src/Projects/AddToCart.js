@@ -61,7 +61,7 @@ function AddToCart() {
             {/* <Nav_bar/> */}
             <div className="add_list">
                  <div className="nav_bar">
-                    <Nav_bar/>
+                    
                 </div>
                 {
                     tableCart.map((item) => {
